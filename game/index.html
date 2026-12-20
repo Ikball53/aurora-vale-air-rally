@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Vale Air Rally</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #10142e; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center;
+           background: radial-gradient(120% 90% at 50% 10%, #2a2350 0%, #10142e 62%); }
+  canvas#sky { width: min(100vw, 160vh); height: min(62.5vw, 100vh); display: block;
+               box-shadow: 0 24px 90px rgba(0,0,0,.55); cursor: crosshair; }
+</style>
+</head>
+<body>
+<main id="stage"><canvas id="sky" width="1280" height="800"></canvas></main>
+<script src="src/vale-world.js"></script>
+<script src="src/aircraft-and-hud.js"></script>
+<script src="src/flight-sim.js"></script>
+</body>
+</html>
